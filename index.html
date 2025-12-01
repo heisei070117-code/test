@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>テトリス</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>テトリス</h1>
+        <div class="game-info">
+            <div class="info-item">
+                <span class="label">スコア:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="info-item">
+                <span class="label">レベル:</span>
+                <span id="level">1</span>
+            </div>
+            <div class="info-item">
+                <span class="label">ライン:</span>
+                <span id="lines">0</span>
+            </div>
+        </div>
+        <canvas id="tetris" width="300" height="600"></canvas>
+        <div class="next-piece">
+            <h3>次のピース</h3>
+            <canvas id="next" width="120" height="120"></canvas>
+        </div>
+        <div class="controls">
+            <button id="start-btn">スタート</button>
+            <button id="pause-btn">ポーズ</button>
+            <button id="restart-btn">リスタート</button>
+        </div>
+        <div class="instructions">
+            <h3>操作方法</h3>
+            <p>← → : 移動</p>
+            <p>↓ : 高速落下</p>
+            <p>↑ : 回転</p>
+            <p>スペース : 一気に落とす</p>
+        </div>
+    </div>
+    <script src="tetris.js"></script>
+</body>
+</html>
